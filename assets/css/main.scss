@@ -1,0 +1,115 @@
+---
+---
+
+// Colors are set before the upstream dark skin so its defaults inherit these.
+$background-color: #141414;
+$text-color: #dededb;
+$primary-color: #b2c5c1;
+$link-color: #b2c5c1;
+$link-color-hover: #edf5f2;
+$link-color-visited: #b2c5c1;
+$border-color: #343433;
+$footer-background-color: #141414;
+$muted-text-color: #aaa9a4;
+$sans-serif: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Arial, sans-serif;
+$global-font-family: $sans-serif;
+$header-font-family: $sans-serif;
+
+@import "minimal-mistakes/skins/dark";
+@import "minimal-mistakes";
+
+html { font-size: 16px; scroll-behavior: smooth; scroll-padding-top: 6rem; }
+body { line-height: 1.8; -webkit-font-smoothing: antialiased; }
+::selection { background: #465952; color: #fff; }
+a { text-underline-offset: .22em; }
+a:focus-visible, button:focus-visible { outline: 2px solid #d3e2dd; outline-offset: 5px; }
+.masthead { border-bottom: 1px solid $border-color; }
+.masthead__inner-wrap { max-width: 1180px; padding: 1.5rem 2rem; }
+.greedy-nav { background: $background-color; }
+.greedy-nav .site-title { font-size: 1.05rem; font-weight: 600; letter-spacing: .01em; }
+.greedy-nav a { margin: 0 .9rem; }
+.greedy-nav .visible-links a { font-size: .875rem; font-weight: 400; }
+.greedy-nav .visible-links a::before { height: 1px; background: $primary-color; }
+.greedy-nav .hidden-links a { font-size: 1rem; }
+#main { max-width: 1180px; padding: 0 2rem; margin-top: 4.25rem; }
+.sidebar { opacity: 1; padding-right: 1.5rem; }
+.sidebar:hover { opacity: 1; }
+.author__avatar { display: block; width: 180px; height: 216px; margin: 0 0 1.75rem; }
+.author__avatar img { display: block; width: 100%; max-width: none; height: 100%; object-fit: cover; object-position: center 35%; border: 1px solid #393937; border-radius: 2px; padding: 0; }
+.author__content { display: block; padding: 0; }
+.sidebar .author__name { font-size: 1.65rem; font-weight: 500; letter-spacing: -.035em; margin: 0 0 .6rem; }
+.sidebar .author__content p { font-size: .875rem; }
+.profile-role { font-size: .875rem; color: $muted-text-color; margin: 0 0 .15rem; }
+.profile-affiliation { font-size: .875rem; margin: 0 0 1.1rem; }
+.author__bio { font-size: .875rem; color: $muted-text-color; line-height: 1.8; margin: 0; }
+.profile-links { display: flex; flex-direction: column; align-items: flex-start; gap: .4rem; margin-top: 1.5rem; font-size: .875rem; }
+.profile-links a { text-decoration: none; }
+.profile-links a:hover { text-decoration: underline; }
+.page { padding-right: 0; }
+.page__inner-wrap { max-width: 740px; }
+.page__title { font-family: Georgia, "Times New Roman", serif; font-size: 2.5rem; font-weight: 400; letter-spacing: -.025em; margin-top: -.45rem; margin-bottom: .3rem; }
+.page__title a { color: $text-color; }
+.page__content { font-size: 1rem; }
+.page__content p { margin-bottom: 1.25rem; }
+.page__content .intro-line { font-size: .875rem; color: $muted-text-color; letter-spacing: .015em; margin-bottom: 1.6rem; }
+.page__content .intro-links { font-size: .875rem; display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.6rem; margin-bottom: 3.2rem; }
+.page__content h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 1.7rem; letter-spacing: -.02em; margin-top: 3.2rem; padding-bottom: .65rem; margin-bottom: 1.5rem; border-bottom: 1px solid $border-color; scroll-margin-top: 2rem; }
+.page__content h3 { font-size: 1.05rem; font-weight: 600; margin: 0; line-height: 1.55; }
+.page__content ul { padding-left: 1.2rem; margin-bottom: 1.1rem; }
+.page__content li { margin-bottom: .4rem; }
+.page__content strong { font-weight: 600; color: #eee; }
+.entry-heading { display: flex; align-items: baseline; justify-content: space-between; gap: .8rem 1.2rem; flex-wrap: wrap; margin: 1.8rem 0 .65rem; }
+.entry-heading:first-of-type { margin-top: 0; }
+.entry-date, .entry-status { font-size: .875rem; color: $muted-text-color; font-weight: 400; }
+.page__content .entry-context { color: $muted-text-color; font-size: .875rem; margin-bottom: .65rem; }
+.section-anchor { position: absolute; top: -5.5rem; }
+.academic-home .page__inner-wrap { position: relative; }
+.page__meta { display: none; }
+.page__footer { border-top: 1px solid $border-color; color: $muted-text-color; background: $background-color; margin-top: 5rem; }
+.page__footer footer { max-width: 1180px; padding: 1.5rem 2rem 2rem; }
+.academic-footer { display: flex; justify-content: space-between; gap: .75rem; flex-wrap: wrap; font-size: .8125rem; }
+.academic-footer p { margin: 0; }
+.academic-footer a { color: $muted-text-color; }
+.page__content .header-link { display: none; }
+
+@media (min-width: 80em) {
+  .sidebar { width: 250px; }
+  .page { width: calc(100% - 310px); }
+}
+@media (min-width: 64em) {
+  .sidebar.sticky { top: 2rem; }
+}
+@media (max-width: 63.99em) {
+  #main { margin-top: 2.75rem; }
+  .sidebar { padding-right: 0; margin-bottom: 3rem; }
+  .academic-profile { display: grid; grid-template-columns: 136px 1fr; gap: 0 1.5rem; align-items: start; }
+  .author__avatar { width: 136px; height: 163px; margin: 0; grid-row: 1 / 3; }
+  .author__content { width: auto; }
+  .sidebar .author__name { margin-top: 0; font-size: 1.6rem; }
+  .profile-links { flex-direction: row; flex-wrap: wrap; gap: .35rem 1rem; margin-top: .8rem; }
+  .profile-role, .profile-affiliation, .author__bio { font-size: .875rem; }
+  .profile-affiliation { margin-bottom: .5rem; }
+  .page { float: none; width: 100%; }
+  .page__inner-wrap { max-width: none; }
+}
+@media (max-width: 40em) {
+  .masthead__inner-wrap { padding: 1.1rem 1.25rem; }
+  #main { padding: 0 1.25rem; margin-top: 2rem; }
+  .greedy-nav a { margin: 0 .65rem; }
+  .academic-profile { grid-template-columns: 96px 1fr; gap: 0 1.15rem; }
+  .author__avatar { width: 96px; height: 120px; }
+  .sidebar .author__name { font-size: 1.4rem; margin-bottom: .3rem; }
+  .profile-role { font-size: .875rem; }
+  .profile-affiliation { font-size: .875rem; }
+  .author__bio { font-size: .875rem; }
+  .profile-links { grid-column: 1 / -1; margin-top: 1.15rem; gap: 1.25rem; font-size: .875rem; }
+  .sidebar { margin-bottom: 2.5rem; }
+  .page__title { font-size: 2.1rem; }
+  .page__content h2 { font-size: 1.55rem; margin-top: 2.6rem; }
+  .entry-heading { flex-direction: column; gap: .2rem; }
+  .page__footer footer { padding: 1.5rem 1.25rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

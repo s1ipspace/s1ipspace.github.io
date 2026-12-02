@@ -1,0 +1,60 @@
+# Main settings. Change these if your GitHub username changes.
+title: "Sieun Lee"
+name: "Sieun Lee"
+description: "Sieun Lee — Mechanical Engineering and Computer Science & Engineering undergraduate at Sungkyunkwan University."
+url: "https://s1ipspace.github.io"
+baseurl: ""
+repository: "s1ipspace/s1ipspace.github.io"
+locale: "en"
+timezone: "Asia/Seoul"
+
+# Theme
+theme: minimal-mistakes-jekyll
+minimal_mistakes_skin: "dark"
+markdown: kramdown
+highlighter: rouge
+permalink: /:title/
+search: false
+breadcrumbs: false
+atom_feed:
+  hide: true
+
+author:
+  name: "Sieun Lee"
+  role: "Undergraduate student"
+  affiliation: "Sungkyunkwan University"
+  bio: "Mechanical Engineering<br>Computer Science & Engineering"
+  avatar: "/assets/images/profile.jpg"
+  avatar_description: "Portrait of Sieun Lee"
+  email: "selee343@skku.edu"
+  github: "s1ipspace"
+
+plugins:
+  - jekyll-include-cache
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: single
+      author_profile: true
+      read_time: false
+      comments: false
+      share: false
+      related: false
+
+include:
+  - _pages
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+  - .bundle
+  - .github
+  - .gitignore
+  - LICENSE
+  - THIRD_PARTY_NOTICES.md
+sass:
+  style: compressed

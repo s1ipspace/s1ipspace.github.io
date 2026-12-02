@@ -1,0 +1,16 @@
+{% assign profile = site.author %}
+<div class="academic-profile h-card" itemscope itemtype="https://schema.org/Person">
+  <div class="author__avatar">
+    <img src="{{ profile.avatar | relative_url }}" alt="{{ profile.avatar_description | default: profile.name | escape }}" itemprop="image" width="400" height="480">
+  </div>
+  <div class="author__content">
+    <h2 class="author__name p-name" itemprop="name">{{ profile.name }}</h2>
+    <p class="profile-role">{{ profile.role }}</p>
+    <p class="profile-affiliation">{{ profile.affiliation }}</p>
+    <div class="author__bio" itemprop="description">{{ profile.bio }}</div>
+  </div>
+  <nav class="profile-links" aria-label="Profile links">
+    <a href="mailto:{{ profile.email }}" class="u-email">Email</a>
+    <a href="https://github.com/{{ profile.github }}" rel="me">GitHub</a>
+  </nav>
+</div>
