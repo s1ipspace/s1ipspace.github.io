@@ -1,8 +1,30 @@
 # Sieun Lee
 
-Personal homepage of Sieun Lee, an undergraduate student in Mechanical Engineering and Computer Science & Engineering at Sungkyunkwan University.
+Personal homepage of Sieun Lee, an undergraduate student at Sungkyunkwan University.
 
 Website: https://s1ipspace.github.io
+
+## Editing
+
+| Content | File |
+| --- | --- |
+| Introduction, education, projects, experience, skills, contact | `index.md` |
+| Profile, email, GitHub account, site settings | `_config.yml` |
+| Navigation | `_data/navigation.yml` |
+| Colors, typography, spacing | `assets/css/main.scss` |
+| Profile photo | `assets/images/profile.jpg` |
+
+## Local development
+
+Requires Ruby 3.3 and Bundler.
+
+```sh
+bundle install
+bundle exec jekyll serve
+```
+
+Open http://localhost:4000. Restart the server after changing `_config.yml`.
+
 
 ## Theme
 
