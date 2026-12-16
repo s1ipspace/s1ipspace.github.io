@@ -1,3 +1,13 @@
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#141414">
 <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    // Use native anchor scrolling so CSS accounts for the sticky masthead.
+    document.querySelectorAll('a[href*="#"]').forEach(function (link) {
+      if (link.origin === location.origin && link.pathname === location.pathname) {
+        link.setAttribute("data-scroll-ignore", "");
+      }
+    });
+  });
+</script>

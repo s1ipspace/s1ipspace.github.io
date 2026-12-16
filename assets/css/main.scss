@@ -18,7 +18,7 @@ $header-font-family: $sans-serif;
 @import "minimal-mistakes/skins/dark";
 @import "minimal-mistakes";
 
-html { font-size: 16px; scroll-behavior: smooth; scroll-padding-top: 6rem; }
+html { font-size: 16px; scroll-behavior: smooth; scroll-padding-top: 7rem; }
 body { line-height: 1.8; -webkit-font-smoothing: antialiased; }
 ::selection { background: #465952; color: #fff; }
 a { text-underline-offset: .22em; }
@@ -53,7 +53,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid #d3e2dd; outline-offs
 .page__content p { margin-bottom: 1.25rem; }
 .page__content .intro-line { font-size: .875rem; color: $muted-text-color; letter-spacing: .015em; margin-bottom: 1.6rem; }
 .page__content .intro-links { font-size: .875rem; display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.6rem; margin-bottom: 3.2rem; }
-.page__content h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 1.7rem; letter-spacing: -.02em; margin-top: 3.2rem; padding-bottom: .65rem; margin-bottom: 1.5rem; border-bottom: 1px solid $border-color; scroll-margin-top: 7rem; }
+.page__content h2 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 1.7rem; letter-spacing: -.02em; margin-top: 3.2rem; padding-bottom: .65rem; margin-bottom: 1.5rem; border-bottom: 1px solid $border-color; }
 .page__content h3 { font-size: 1.05rem; font-weight: 600; margin: 0; line-height: 1.55; }
 .page__content ul { padding-left: 1.2rem; margin-bottom: 1.1rem; }
 .page__content li { margin-bottom: .4rem; }
@@ -77,7 +77,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid #d3e2dd; outline-offs
   .page { width: calc(100% - 310px); }
 }
 @media (min-width: 64em) {
-  .sidebar.sticky { top: 2rem; }
+  .sidebar.sticky { top: 7rem; }
 }
 @media (max-width: 63.99em) {
   #main { margin-top: 2.75rem; }
